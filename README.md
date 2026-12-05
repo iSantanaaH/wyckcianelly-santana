@@ -1,59 +1,55 @@
-# WyckcianellyPortfolio
+# 🧬🎵 Projeto: Currículo Wyckcianelly Santana
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+![Status](https://img.shields.io/badge/Status-Pronta%20para%20a%20Sala%20de%20Aula-2e7d32?style=for-the-badge)
+![Core](https://img.shields.io/badge/Core-Ci%C3%AAncias%20Biol%C3%B3gicas-1b5e20?style=for-the-badge)
+![Diferencial](https://img.shields.io/badge/Bonus%20Skill-Licenciatura%20em%20M%C3%BAsica-455a64?style=for-the-badge)
+![Local](https://img.shields.io/badge/Local-Ribeira%20do%20Pombal%20%E2%80%93%20BA-0277bd?style=for-the-badge)
 
-## Development server
+> **"A única pessoa capaz de explicar o Ciclo de Krebs, reger um coral escolar e ainda ensinar legislação de trânsito — tudo no mesmo expediente."**
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 💡 Sobre este Repositório
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Este repositório nasceu como um *side-project* de marido dev: versionar, estruturar e gerar em alta definição o currículo profissional da **Wyckcianelly Santana dos Santos** — Professora de Biologia, educadora multidisciplinar e especialista em transformar aulas teóricas em experiências que os alunos realmente entendem.
 
-## Code scaffolding
+Em vez de deixar um arquivo perdido em pastas aleatórias como `curriculo_final_v2_agora_vai.docx`, este repo centraliza a documentação estruturada dela pronta para impressão e entrega nas instituições de ensino de **Ribeira do Pombal – BA** e região.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## 🛠️ Tech Stack & Formação Acadêmica
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Se fosse uma stack de engenharia, seria *Full-Stack Educação & Sustentabilidade*:
 
-```bash
-ng generate --help
-```
+| Módulo / Titulação | Instituição | Ano | Status |
+| :--- | :--- | :---: | :---: |
+| 🧬 **Licenciatura em Ciências Biológicas** | Centro Universitário AGES (UniAGES) | `2018` | `✅ Concluído` |
+| 🎵 **Licenciatura em Música** | Centro Universitário ETEP | `2025` | `✅ Concluído` |
+| 🌱 **Pós-Graduação em Educação e Desenvolvimento Sustentável** | FAVENI | `2020` | `✅ Concluído` |
+| 🏛️ **Pós-Graduação em Políticas Públicas na Educação Básica** | Faculdade Batista Brasileira (FBB) | `2017` | `✅ Concluído` |
+| 🚦 **Formação de Instrutor de Trânsito (180h)** | Escola Baiana de Tecnologia, Transporte e Trânsito (EBT) | `2021` | `✅ Certificado` |
 
-## Building
+---
 
-To build the project run:
+## 🚀 Principais "Features" Pedagógicas
 
-```bash
-ng build
-```
+* **Core Engine (Biologia & Ciências):** Domínio completo de Citologia, Genética, Ecologia, Evolução, Botânica, Zoologia e Fisiologia Humana, com foco total em desempenho escolar e preparação para o ENEM.
+* **BNCC & Metodologias Ativas:** Planejamento curricular orientado por competências, sequências didáticas investigativas e aulas experimentais.
+* **Módulo Interdisciplinar (Música + Ciência):** Capacidade única de integrar expressão artística, ludicidade e rigor científico dentro da sala de aula.
+* **Sustentabilidade na Prática:** Condução de feiras de ciências, hortas pedagógicas e projetos de conscientização socioambiental.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## 📞 Contato Direto (Para Escolas e Recrutadores)
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Se você chegou até aqui procurando uma professora comprometida, com formação sólida e disponibilidade integral de horários:
 
-```bash
-ng test
-```
+* 📍 **Cidade:** Ribeira do Pombal – BA (CEP: 48400-000)
+* 📱 **Telefone / WhatsApp:** [(75) 9 9800-5019](https://wa.me/5575998005019)
+* ✉️ **E-mail:** `wyckcianelly1996@gmail.com`
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+<p align="center">
+  Feito com ☕, código e orgulho pelo marido • 2026
+</p>

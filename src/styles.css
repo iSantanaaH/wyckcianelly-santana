@@ -1,3 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+@theme {
+  --color-forest: #1b4332;
+  --color-forest-dark: #122d21;
+  --color-forest-mid: #2d6a4f;
+  --color-sage: #d8f3dc;
+  --color-sage-soft: #edf8ef;
+  --color-emerald-accent: #52b788;
+  --color-ivory: #faf9f6;
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+
+  --font-serif: 'Lora', Georgia, Cambria, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.botanical-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(27, 67, 50, 0.08) 1px, transparent 0);
+  background-size: 28px 28px;
+}
