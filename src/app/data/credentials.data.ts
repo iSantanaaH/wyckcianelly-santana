@@ -74,7 +74,7 @@ export const CREDENTIALS: Credential[] = [
     completionInfo: 'Concluído em 2017',
     workloadOrRegistry: 'Carga horária: 400 horas • Certificado emitido em 20/04/2017',
     highlights: [
-      'Monografia: Gestão Educacional Democrática na administração escolar',
+      'Monografia: Gestão Educacional Democrática na administração escoPós-Graduação Lato Sensu em Ecologia e Desenvolvimento Sustentávellar',
       'Ênfase em políticas educacionais, inclusão, equidade e gestão democrática',
     ],
     pdfPath: '/documents/certificado-pos-politicas-publicas-fbb.pdf',
@@ -83,7 +83,7 @@ export const CREDENTIALS: Credential[] = [
   },
   {
     id: 'faveni-sustentabilidade',
-    title: 'Pós-Graduação Lato Sensu em Educação e Desenvolvimento Sustentável',
+    title: 'Pós-Graduação Lato Sensu em Ecologia e Desenvolvimento Sustentável',
     category: 'pos',
     categoryLabel: 'Especialização Lato Sensu',
     institution: 'Faculdade Venda Nova do Imigrante (FAVENI)',
@@ -94,6 +94,9 @@ export const CREDENTIALS: Credential[] = [
       'Concepção de projetos socioambientais, hortas pedagógicas e feiras de ciências',
       'Articulação curricular entre ecologia, cidadania e sustentabilidade escolar',
     ],
+    pdfPath: '/documents/diploma-ecologia-sustentavel.pdf',
+    downloadFilename: 'diploma-ecologia-sustentavel.pdf',
+    documentLabel: 'Baixar Certificado (PDF)',
   },
   {
     id: 'ebt-instrutor-transito',
